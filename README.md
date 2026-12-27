@@ -6,6 +6,10 @@ If you share some of the same interests, or have some interesting related ideas 
 
 shermam.miranda@hotmail.com
 
+## Projects
+
+[Can I Beat](https://shermam.github.io/canibeat/) - find the chain of real chess games that proves you can beat anyone, even Magnus Carlsen.
+
 ## Posts
 
 [SHA-1 in Javascript](https://shermam.github.io/posts/sha1)
